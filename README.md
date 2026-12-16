@@ -42,9 +42,3 @@ llm.py           prompts and LLM calls
 study_tools.py   summary and exam questions
 database.py      SQLite storage for PDFs and chat history
 ```
-
-## Limitations
-- Scanned PDFs (images only) are not supported (no OCR)
-- Only the top 4 passages are used per question
-- Summary and exam questions use up to 12 evenly spread passages from the
-  chosen page range
